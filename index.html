@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>YouTube Clone</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- Link external CSS file -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- TOP NAVBAR -->
+  <header class="navbar">
+    <div class="nav-left">
+      <div class="hamburger">
+        <span></span><span></span><span></span>
+      </div>
+      <div class="logo">
+        <div class="logo-box"></div>
+        <span>MyTube</span>
+        <span class="country-code">IN</span>
+      </div>
+    </div>
+
+    <div class="nav-center">
+      <div class="search-box">
+        <input type="text" placeholder="Search" />
+        <button class="search-btn">🔍</button>
+      </div>
+      <div class="mic-btn">🎤</div>
+    </div>
+
+    <div class="nav-right">
+      <div class="nav-icon-circle">＋</div>
+      <div class="nav-icon-circle">🔔</div>
+      <div class="profile">A</div>
+    </div>
+  </header>
+
+  <!-- MAIN LAYOUT -->
+  <div class="main">
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+      <div class="sidebar-section">
+        <div class="sidebar-item">
+          <div class="sidebar-icon">🏠</div>
+          <span>Home</span>
+        </div>
+        <div class="sidebar-item">
+          <div class="sidebar-icon">🎬</div>
+          <span>Shorts</span>
+        </div>
+        <div class="sidebar-item">
+          <div class="sidebar-icon">📺</div>
+          <span>Subscriptions</span>
+        </div>
+      </div>
+
+      <div class="sidebar-section">
+        <div class="sidebar-title">You</div>
+        <div class="sidebar-item">
+          <div class="sidebar-icon">📁</div>
+          <span>Your channel</span>
+        </div>
+        <div class="sidebar-item">
+          <div class="sidebar-icon">🕒</div>
+          <span>History</span>
+        </div>
+        <div class="sidebar-item">
+          <div class="sidebar-icon">▶️</div>
+          <span>Your videos</span>
+        </div>
+        <div class="sidebar-item">
+          <div class="sidebar-icon">⏱</div>
+          <span>Watch later</span>
+        </div>
+      </div>
+
+      <div class="sidebar-section">
+        <div class="sidebar-title">Explore</div>
+        <div class="sidebar-item">
+          <div class="sidebar-icon">🔥</div>
+          <span>Trending</span>
+        </div>
+        <div class="sidebar-item">
+          <div class="sidebar-icon">🎵</div>
+          <span>Music</span>
+        </div>
+        <div class="sidebar-item">
+          <div class="sidebar-icon">🎮</div>
+          <span>Gaming</span>
+        </div>
+        <div class="sidebar-item">
+          <div class="sidebar-icon">📰</div>
+          <span>News</span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- CONTENT -->
+    <main class="content">
+      <!-- CATEGORY CHIPS -->
+      <div class="chips">
+        <div class="chip active">All</div>
+        <div class="chip">Music</div>
+        <div class="chip">Programming</div>
+        <div class="chip">Electronics</div>
+        <div class="chip">Live</div>
+        <div class="chip">Gadgets</div>
+        <div class="chip">Gaming</div>
+        <div class="chip">Podcasts</div>
+      </div>
+
+      <!-- VIDEO GRID -->
+      <section class="video-grid">
+        <!-- VIDEO CARD 1 -->
+        <article class="video-card">
+          <div class="thumbnail"></div>
+          <div class="video-info">
+            <div class="channel-avatar"></div>
+            <div class="video-text">
+              <div class="title">
+                Learn HTML & CSS – Beginner Friendly Tutorial (2025)
+              </div>
+              <div class="channel-name">CodeWithAngshu</div>
+              <div class="meta">
+                <span>150K views</span>
+                <span>3 days ago</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- VIDEO CARD 2 -->
+        <article class="video-card">
+          <div class="thumbnail"></div>
+          <div class="video-info">
+            <div class="channel-avatar"></div>
+            <div class="video-text">
+              <div class="title">
+                GATE ECE 2027 Strategy – From 2nd Year to Top Rank
+              </div>
+              <div class="channel-name">ECE Mentor</div>
+              <div class="meta">
+                <span>89K views</span>
+                <span>1 week ago</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- VIDEO CARD 3 -->
+        <article class="video-card">
+          <div class="thumbnail"></div>
+          <div class="video-info">
+            <div class="channel-avatar"></div>
+            <div class="video-text">
+              <div class="title">
+                Frontend Roadmap 2025 – HTML, CSS, JS, React
+              </div>
+              <div class="channel-name">Web Dev Simplified</div>
+              <div class="meta">
+                <span>400K views</span>
+                <span>2 weeks ago</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- VIDEO CARD 4 -->
+        <article class="video-card">
+          <div class="thumbnail"></div>
+          <div class="video-info">
+            <div class="channel-avatar"></div>
+            <div class="video-text">
+              <div class="title">
+                Digital Electronics in 1 Shot – HITK Special
+              </div>
+              <div class="channel-name">ExamReady</div>
+              <div class="meta">
+                <span>25K views</span>
+                <span>5 days ago</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- EXTRA CARDS -->
+        <article class="video-card">
+          <div class="thumbnail"></div>
+          <div class="video-info">
+            <div class="channel-avatar"></div>
+            <div class="video-text">
+              <div class="title">Data Structures in C++ – Full Course</div>
+              <div class="channel-name">DSA Mastery</div>
+              <div class="meta">
+                <span>310K views</span>
+                <span>1 month ago</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card">
+          <div class="thumbnail"></div>
+          <div class="video-info">
+            <div class="channel-avatar"></div>
+            <div class="video-text">
+              <div class="title">
+                Build a YouTube Clone using HTML & CSS
+              </div>
+              <div class="channel-name">Angshu Codes</div>
+              <div class="meta">
+                <span>9.8K views</span>
+                <span>2 weeks ago</span>
+              </div>
+            </div>
+          </div>
+        </article>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
